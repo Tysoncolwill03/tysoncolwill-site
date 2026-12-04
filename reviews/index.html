@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reviews | Tyson Colwill</title>
+<meta name="description" content="What clients say about working with Tyson Colwill, an insurance broker in Barrie serving Ontario. Leave a Google review if you've worked together.">
+<link rel="canonical" href="https://tysoncolwill.ca/reviews/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Reviews | Tyson Colwill">
+<meta property="og:description" content="What clients say about working with Tyson Colwill, an insurance broker in Barrie serving Ontario. Leave a Google review if you've worked together.">
+<meta property="og:url" content="https://tysoncolwill.ca/reviews/">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/articles.css">
+<style>
+.review-modal{position:fixed;inset:0;z-index:30;display:grid;place-items:center;padding:24px;background:#142f42b8}
+.review-modal-panel{position:relative;width:min(460px,100%);background:#fcfdfc;color:var(--ink);padding:40px 32px 32px;border-radius:5px}
+.review-modal-panel h2{font-size:clamp(32px,4vw,44px);margin:0 0 14px}
+.review-modal-panel p{margin:0 0 22px}
+.review-modal-close{position:absolute;top:8px;right:10px;border:0;background:transparent;color:var(--navy);font:28px/1 'DM Sans',sans-serif;padding:8px;cursor:pointer}
+.reviews-action{margin-top:8px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="brand" href="/">Tyson Colwill<span>INSURANCE BROKER</span></a>
+<nav aria-label="Main navigation">
+<a href="/#about">Meet Tyson</a>
+<a href="/#coverage">Coverage</a>
+<a href="/insurance-tips/">Insurance Tips</a>
+<a href="/reviews/" aria-current="page">Reviews</a>
+<a href="/as-seen/">As Seen, Find Tyson</a>
+<a class="button small" href="/#quote">Request a quote</a>
+</nav>
+</header>
+<main id="main" class="guest-page">
+<p class="eyebrow">REVIEWS</p>
+<h1>What Clients Say About Working With Tyson</h1>
+<p>There aren't any reviews on this page yet. If we've worked together, I'd be grateful if you left a few words on Google.</p>
+<p class="reviews-action"><a class="button" href="https://g.page/r/CRk_N86Zni41EAI/review" target="_blank" rel="noopener noreferrer">Leave a Google review</a></p>
+<!--
+  Real Google reviews only. Paste each one word for word, and shorten the last name to an initial.
+
+  <article>
+    <h2>Topic</h2>
+    <blockquote>
+      <p>“Full review text.”</p>
+      <footer>First L.</footer>
+    </blockquote>
+  </article>
+-->
+</main>
+<div class="review-modal" id="review-modal" hidden>
+<div class="review-modal-panel" role="dialog" aria-modal="true" aria-labelledby="review-modal-title">
+<button type="button" class="review-modal-close" aria-label="Close">×</button>
+<h2 id="review-modal-title">Would you leave a Google review?</h2>
+<p>If we've worked together, a few words on Google help someone else decide who to call. It only takes a minute.</p>
+<a class="button" href="https://g.page/r/CRk_N86Zni41EAI/review" target="_blank" rel="noopener noreferrer">Leave a Google review</a>
+</div>
+</div>
+<footer>
+<div class="brand">Tyson Colwill<span>INSURANCE BROKER</span></div>
+<div><a href="tel:+17057156109">705-715-6109</a><br><a href="mailto:tysonc@soundinsurance.ca">tysonc@soundinsurance.ca</a></div>
+<div class="footer-review"><a class="review-button" href="https://g.page/r/CRk_N86Zni41EAI/review" target="_blank" rel="noopener noreferrer">Leave Me a Google Review <span aria-hidden="true">↗</span></a></div>
+<div class="brokerage-credit"><p>Insurance services provided through<br><a href="https://www.soundinsurance.ca/" target="_blank" rel="noopener"><strong>Sound Insurance Services Inc.</strong></a></p><address>205 Lesmill Road<br>Toronto, ON M3B 2V1</address><p>Tyson is based in Barrie and serves all of Ontario.<br>Coverage is subject to insurer eligibility, terms and approval.</p></div>
+</footer>
+<script>
+(function () {
+  var key = 'tyson-review-ask';
+  var modal = document.getElementById('review-modal');
+  if (!modal) return;
+  try { if (sessionStorage.getItem(key)) return; } catch (error) {}
+  var dialog = modal.querySelector('[role="dialog"]');
+  var closeBtn = modal.querySelector('.review-modal-close');
+  function remember() {
+    try { sessionStorage.setItem(key, '1'); } catch (error) {}
+  }
+  function close() {
+    if (modal.hidden) return;
+    modal.hidden = true;
+    document.body.style.overflow = '';
+    remember();
+  }
+  modal.addEventListener('click', function (event) {
+    if (event.target === modal) close();
+  });
+  dialog.addEventListener('click', function (event) { event.stopPropagation(); });
+  closeBtn.addEventListener('click', close);
+  dialog.querySelector('a').addEventListener('click', close);
+  document.addEventListener('keydown', function (event) {
+    if (modal.hidden) return;
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      close();
+      return;
+    }
+    if (event.key !== 'Tab') return;
+    var focusable = dialog.querySelectorAll('button, a');
+    var first = focusable[0];
+    var last = focusable[focusable.length - 1];
+    if (event.shiftKey && document.activeElement === first) {
+      event.preventDefault();
+      last.focus();
+    } else if (!event.shiftKey && document.activeElement === last) {
+      event.preventDefault();
+      first.focus();
+    }
+  });
+  remember();
+  modal.hidden = false;
+  document.body.style.overflow = 'hidden';
+  closeBtn.focus();
+})();
+</script>
+</body>
+</html>
