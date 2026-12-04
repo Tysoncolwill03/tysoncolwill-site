@@ -7,10 +7,21 @@ After Cloudflare Pages is connected to this repo, changes pushed to the `main` b
 ## Pages
 
 - `/` — homepage (`index.html`, `style.css`, `app.js`)
-- `/self-employed-homebuyers-barrie/` — guest article by Lora Fenn
-- `/first-time-home-buyers-barrie/` — guest article by Lora Fenn
+- `/insurance-tips/` — Tyson’s own insurance articles, newest first
+- `/home-insurance-cost-barrie-ontario/` — home insurance cost in Barrie and Ontario
+- `/self-employed-homebuyers-barrie/` — guest article by Lora Fenn (not listed under Insurance Tips)
+- `/first-time-home-buyers-barrie/` — guest article by Lora Fenn (not listed under Insurance Tips)
 
 Also included: `articles.css`, `robots.txt`, and `sitemap.xml`.
+
+## Adding an insurance tip
+
+Insurance Tips is only for Tyson’s own articles. Guest posts stay off `/insurance-tips/` and off the homepage Latest posts section. There is no build step. When a new post is ready:
+
+1. Add the article as `your-post-slug/index.html`, using the same header, footer, and `articles.css` as the other article pages.
+2. Paste a new item at the **top** of the list in `insurance-tips/index.html` (newest first). Each item is a title link plus a one-line summary. A copy-paste example is in the HTML comment there.
+3. Paste the same post at the **top** of Latest posts in `index.html`. Keep only the three newest articles in that section. A copy-paste example is in the HTML comment there.
+4. Add the article URL to `sitemap.xml`.
 
 ## Local preview
 
