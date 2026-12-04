@@ -8,6 +8,8 @@ After Cloudflare Pages is connected to this repo, changes pushed to the `main` b
 
 - `/` — homepage (`index.html`, `style.css`, `app.js`)
 - `/insurance-tips/` — Tyson’s own insurance articles, newest first
+- `/reviews/` — client reviews (none posted yet; do not add paraphrased reviews)
+- `/as-seen/` — where Tyson is featured online
 - `/home-insurance-cost-barrie-ontario/` — home insurance cost in Barrie and Ontario
 - `/self-employed-homebuyers-barrie/` — guest article by Lora Fenn (not listed under Insurance Tips)
 - `/first-time-home-buyers-barrie/` — guest article by Lora Fenn (not listed under Insurance Tips)
@@ -22,6 +24,10 @@ Insurance Tips is only for Tyson’s own articles. Guest posts stay off `/insura
 2. Paste a new item at the **top** of the list in `insurance-tips/index.html` (newest first). Each item is a title link plus a one-line summary. A copy-paste example is in the HTML comment there.
 3. Paste the same post at the **top** of Latest posts in `index.html`. Keep only the three newest articles in that section. A copy-paste example is in the HTML comment there.
 4. Add the article URL to `sitemap.xml`.
+
+## As Seen
+
+`/as-seen/` is a short list of places Tyson is featured. To add one, paste a new `<li>` in `as-seen/index.html`. A copy-paste example is in the HTML comment there.
 
 ## Local preview
 
