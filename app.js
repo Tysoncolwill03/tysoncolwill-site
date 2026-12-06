@@ -1,5 +1,9 @@
 const typeSelect = document.getElementById('insurance-type');
 const quoteForm = document.getElementById('quote-form');
+const presetType = new URLSearchParams(location.search).get('type');
+if (presetType && [...typeSelect.options].some(option => option.value === presetType)) {
+  typeSelect.value = presetType;
+}
 const submitButton = quoteForm.querySelector('button[type="submit"]');
 const formStatus = document.getElementById('form-status');
 
