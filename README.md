@@ -1,8 +1,8 @@
 # tysoncolwill.ca
 
-This repository is the source for [tysoncolwill.ca](https://tysoncolwill.ca), a hand-coded static HTML site deployed with [Cloudflare Pages](https://pages.cloudflare.com/).
+This repository is the source for [tysoncolwill.ca](https://tysoncolwill.ca), a hand-coded static HTML site. Production deploys go through Cloudflare Workers Builds (`npx wrangler deploy`) to the Worker `tysoncolwill-site`.
 
-After Cloudflare Pages is connected to this repo, changes pushed to the `main` branch publish to the live site. There is no build step; the site root is this folder.
+Changes pushed to the `main` branch publish to the live site. There is no build step; the site root is this folder.
 
 ## Pages
 
